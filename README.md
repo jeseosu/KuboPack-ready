@@ -4,7 +4,7 @@
 
 - `pack.mcmeta` + `assets/` — ресурспак (текстуры качалки и чарончика, звуки МГЕ статусов).
   Готовый zip — `KuboPack-ready.zip` в корне репозитория.
-- `plugins/` — джары плагинов: Kubobryanka, Charonchik, Kachalka. Кидать в `plugins/` сервера.
+- `plugins/` — джары плагинов: Kubobryanka, Charonchik, Kachalka, FoodHyperfocus. Кидать в `plugins/` сервера.
 
 ## server.properties
 ```
