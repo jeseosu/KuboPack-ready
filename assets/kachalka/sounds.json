@@ -1,0 +1,38 @@
+{
+  "mge.brotok": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kachalka:mge/brotok",
+        "stream": true
+      }
+    ]
+  },
+  "mge.status1": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kachalka:mge/status1",
+        "stream": true
+      }
+    ]
+  },
+  "mge.status2": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kachalka:mge/status2",
+        "stream": true
+      }
+    ]
+  },
+  "mge.status3": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kachalka:mge/status3",
+        "stream": true
+      }
+    ]
+  }
+}
