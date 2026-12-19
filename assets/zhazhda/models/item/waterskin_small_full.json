@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "zhazhda:item/waterskin_small_full"
+ }
+}

@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/generated", "textures": {"layer0": "kazan:item/drink_liquid", "layer1": "kazan:item/drink_glass"}}
