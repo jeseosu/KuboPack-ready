@@ -22,6 +22,7 @@ clothes:
     recipe:
       shape: ["W W", "WRW", "WWW"]
       keys: {W: BLACK_WOOL, R: RED_DYE}
+    warmth: 3.0                 # для плагина Klimat: + греет, - холодит
 ```
 Бесформенный крафт: `recipe: { shapeless: [LEATHER_BOOTS, WHITE_DYE] }`.
 
