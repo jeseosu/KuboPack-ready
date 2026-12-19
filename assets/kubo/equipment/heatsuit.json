@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "kubo:heatsuit"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "kubo:heatsuit"
+      }
+    ]
+  }
+}

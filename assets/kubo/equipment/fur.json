@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "kubo:fur"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "kubo:fur"
+      }
+    ]
+  }
+}
