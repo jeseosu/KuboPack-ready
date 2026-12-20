@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "apocalypse:runner"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "apocalypse:runner"
+   }
+  ]
+ }
+}
