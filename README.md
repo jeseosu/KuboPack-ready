@@ -3,13 +3,13 @@
 Ресурспак и плагины для сервера (Paper 26.2).
 
 - `pack.mcmeta` + `assets/` — ресурспак (текстуры качалки и чарончика, звуки МГЕ статусов).
-  Готовый zip — `KuboPack-v16.zip` в корне репозитория.
-- `plugins/` — джары плагинов: Kubobryanka, Charonchik, Kachalka, FoodHyperfocus, KuboWear, Peregruz, Travma, Klimat, Zhazhda, Kazan, Apocalypse, Kuznya, Barrikada, KuboGuide, Monetki, Professii, Stranniki, Groby, Navyki. Кидать в `plugins/` сервера.
+  Готовый zip — `KuboPack-v17.zip` в корне репозитория.
+- `plugins/` — джары плагинов: Kubobryanka, Charonchik, Kachalka, FoodHyperfocus, KuboWear, Peregruz, Travma, Klimat, Zhazhda, Kazan, Apocalypse, Kuznya, Barrikada, KuboGuide, Monetki, Professii, Stranniki, Groby, Navyki, Adaptaciya, Otdyh, Priemy, Pripasy, Lavka, Gigiena, Zveri, Ruiny. Кидать в `plugins/` сервера.
 
 ## server.properties
 ```
-resource-pack=https://raw.githubusercontent.com/jeseosu/KuboPack-ready/main/KuboPack-v16.zip
-resource-pack-sha1=f259e40cc008b6fe7698f14cb55ef68b5c92ed8e
+resource-pack=https://raw.githubusercontent.com/jeseosu/KuboPack-ready/main/KuboPack-v17.zip
+resource-pack-sha1=fadbb08f529dc9d3e0ad7e3759dd16eea5561dd5
 require-resource-pack=true
 ```
 

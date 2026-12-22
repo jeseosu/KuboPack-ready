@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "pripasy:item/fruit",
+  "layer1": "pripasy:item/fruit_d"
+ }
+}
